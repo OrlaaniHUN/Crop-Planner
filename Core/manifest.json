@@ -1,0 +1,10 @@
+{
+  "Name": "Crop PLanner",
+  "Author": "Orlaani",
+  "Version": "1.0.2",
+  "Description": "Helps you to plan out your garden",
+  "UniqueID": "Orlaani.CropPlanner",
+  "EntryDll": "Crop-Planner.dll",
+  "MinimumApiVersion": "4.4.0",
+  "UpdateKeys": []
+}
